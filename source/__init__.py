@@ -8,24 +8,6 @@ __version__ = "6.7"
 __date__ = "22 Sep 2022"
 
 
-bl_info = {
-    "name": "Magic UV",
-    "author": "Nutti, Mifth, Jace Priester, kgeogeo, mem, imdjs, "
-              "Keith (Wahooney) Boshoff, McBuff, MaxRobinot, "
-              "Alexander Milovsky, Dusan Stevanovic, MatthiasThDs, "
-              "theCryingMan, PratikBorhade302",
-    "version": (6, 7, 0),
-    "blender": (3, 4, 0),
-    "location": "See Add-ons Preferences",
-    "description": "UV Toolset. See Add-ons Preferences for details",
-    "warning": "",
-    "support": "COMMUNITY",
-    "doc_url": "{BLENDER_MANUAL_URL}/addons/uv/magic_uv.html",
-    "tracker_url": "https://github.com/nutti/Magic-UV",
-    "category": "UV",
-}
-
-
 if "bpy" in locals():
     import importlib
     importlib.reload(common)
