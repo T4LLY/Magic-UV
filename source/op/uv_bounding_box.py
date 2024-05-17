@@ -409,7 +409,7 @@ class StateNone(StateBase):
         Update state
         """
         user_prefs = compat.get_user_preferences(context)
-        prefs = user_prefs.addons["magic_uv"].preferences
+        prefs = user_prefs.addons[__package__].preferences
         cp_react_size = prefs.uv_bounding_box_cp_react_size
         is_uscaling = context.scene.muv_uv_bounding_box_uniform_scaling
         if (event.type == 'LEFTMOUSE') and (event.value == 'PRESS'):
@@ -648,7 +648,7 @@ class MUV_OT_UVBoundingBox(bpy.types.Operator):
             return
 
         user_prefs = compat.get_user_preferences(context)
-        prefs = user_prefs.addons["magic_uv"].preferences
+        prefs = user_prefs.addons[__package__].preferences
         cp_size = prefs.uv_bounding_box_cp_size
 
         gpu.state.program_point_size_set(False)

@@ -172,7 +172,7 @@ def get_debug_mode(self):
 class MUV_Preferences(AddonPreferences):
     """Preferences class: Preferences for this add-on"""
 
-    bl_idname = "magic_uv"
+    bl_idname = __package__
 
     def update_enable_builtin_menu(self, _):
         if self['enable_builtin_menu']:

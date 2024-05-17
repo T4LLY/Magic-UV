@@ -33,7 +33,7 @@ def register():
     utils.bl_class_registry.BlClassRegistry.register()
     properties.init_props(bpy.types.Scene)
     user_prefs = utils.compatibility.get_user_preferences(bpy.context)
-    if user_prefs.addons['magic_uv'].preferences.enable_builtin_menu:
+    if user_prefs.addons[__package__].preferences.enable_builtin_menu:
         preferences.add_builtin_menu()
 
 
