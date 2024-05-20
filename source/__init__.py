@@ -43,5 +43,5 @@ def unregister():
     utils.bl_class_registry.BlClassRegistry.unregister()
 
 
-if __name__ == "__main__":
+if __package__ == "__main__":
     register()
