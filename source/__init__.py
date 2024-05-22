@@ -4,7 +4,7 @@
 
 __author__ = "Nutti <nutti.metro@gmail.com>"
 __status__ = "production"
-__version__ = "6.7"
+__version__ = "6.7.1"
 __date__ = "22 Sep 2022"
 
 
@@ -43,5 +43,5 @@ def unregister():
     utils.bl_class_registry.BlClassRegistry.unregister()
 
 
-if __package__ == "__main__":
+if __name__ == "__main__":
     register()

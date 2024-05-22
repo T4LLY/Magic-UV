@@ -4,7 +4,7 @@
 
 __author__ = "imdjs, Nutti <nutti.metro@gmail.com>"
 __status__ = "production"
-__version__ = "6.6"
+__version__ = "6.7.1"
 __date__ = "22 Apr 2022"
 
 import math

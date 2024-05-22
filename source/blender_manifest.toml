@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 id = "magic_uv"
 name = "Magic UV"
-version = "6.7.0"
+version = "6.7.1"
 tagline = "UV Toolset. See Add-ons Preferences for details"
 maintainer = "Community"
 type = "add-on"

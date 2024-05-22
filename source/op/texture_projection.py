@@ -4,7 +4,7 @@
 
 __author__ = "Nutti <nutti.metro@gmail.com>"
 __status__ = "production"
-__version__ = "6.7"
+__version__ = "6.7.1"
 __date__ = "9 Sep 2022"
 
 from collections import namedtuple
@@ -21,6 +21,7 @@ from bpy.props import (
 )
 import mathutils
 
+from .. import __package__ as base_package
 from .. import common
 from ..utils.bl_class_registry import BlClassRegistry
 from ..utils.property_class_registry import PropertyClassRegistry
@@ -45,7 +46,7 @@ def _get_canvas(context):
     """
     sc = context.scene
     user_prefs = compat.get_user_preferences(context)
-    prefs = user_prefs.addons[__package__].preferences
+    prefs = user_prefs.addons[base_package].preferences
 
     region_w = context.region.width
     region_h = context.region.height

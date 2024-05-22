@@ -4,7 +4,7 @@
 
 __author__ = "Nutti <nutti.metro@gmail.com>, Mifth, MaxRobinot"
 __status__ = "production"
-__version__ = "6.6"
+__version__ = "6.7.1"
 __date__ = "22 Apr 2022"
 
 from collections import OrderedDict

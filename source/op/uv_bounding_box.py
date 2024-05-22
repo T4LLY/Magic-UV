@@ -4,7 +4,7 @@
 
 __author__ = "Nutti <nutti.metro@gmail.com>"
 __status__ = "production"
-__version__ = "6.7"
+__version__ = "6.7.1"
 __date__ = "9 Sep 2022"
 
 from enum import IntEnum
@@ -15,6 +15,7 @@ import mathutils
 import bmesh
 from bpy.props import BoolProperty, EnumProperty
 
+from .. import __package__ as base_package
 from .. import common
 from ..utils.bl_class_registry import BlClassRegistry
 from ..utils.property_class_registry import PropertyClassRegistry
@@ -409,7 +410,7 @@ class StateNone(StateBase):
         Update state
         """
         user_prefs = compat.get_user_preferences(context)
-        prefs = user_prefs.addons[__package__].preferences
+        prefs = user_prefs.addons[base_package].preferences
         cp_react_size = prefs.uv_bounding_box_cp_react_size
         is_uscaling = context.scene.muv_uv_bounding_box_uniform_scaling
         if (event.type == 'LEFTMOUSE') and (event.value == 'PRESS'):
@@ -648,7 +649,7 @@ class MUV_OT_UVBoundingBox(bpy.types.Operator):
             return
 
         user_prefs = compat.get_user_preferences(context)
-        prefs = user_prefs.addons[__package__].preferences
+        prefs = user_prefs.addons[base_package].preferences
         cp_size = prefs.uv_bounding_box_cp_size
 
         gpu.state.program_point_size_set(False)
